@@ -1,0 +1,270 @@
+PowerGram - Contratto di licenza d'uso / End User License Agreement
+
+Copyright (c) 2026 il titolare di PowerGram / the owner of PowerGram.
+Tutti i diritti riservati. All rights reserved.
+
+Il testo italiano è quello che fa fede; la traduzione inglese che segue è
+data per comodità.
+The Italian text is the binding one; the English translation below is
+provided for convenience.
+
+==============================================================================
+CONTRATTO DI LICENZA D'USO DI POWERGRAM
+==============================================================================
+
+Installando, avviando o usando PowerGram accetti questo contratto. Se non lo
+accetti, non installare e non usare il programma.
+
+1. Parti e definizioni
+   «Licenziante»: il titolare dei diritti su PowerGram, i cui dati e
+   recapiti sono indicati al momento della registrazione e dell'acquisto.
+   «Utente»: la persona fisica o giuridica che installa o usa PowerGram.
+   «Programma»: PowerGram, cioè il software, i suoi aggiornamenti, la
+   documentazione e i file che lo accompagnano, esclusi i Componenti di
+   terze parti.
+   «Componenti di terze parti»: il software scritto da altri e incluso nel
+   Programma, elencato nel file THIRD_PARTY_NOTICES.txt.
+   «Abbonamento»: il periodo d'uso a pagamento acquistato dall'Utente, con la
+   durata e il prezzo indicati al momento dell'acquisto. Ogni Abbonamento
+   vale per un solo computer.
+
+2. Concessione della licenza
+   Il Licenziante concede all'Utente una licenza d'uso del Programma non
+   esclusiva, non trasferibile e non cedibile in sublicenza, per il periodo
+   di prova e poi per la durata dell'Abbonamento, su un solo computer. Il
+   Licenziante può concedere, a sua scelta, licenze senza scadenza. Il
+   Programma è concesso in licenza, non venduto: la proprietà e tutti i
+   diritti sul Programma restano del Licenziante.
+
+3. Periodo di prova
+   Al primo avvio il Programma funziona per intero per 10 (dieci) giorni,
+   senza pagamento. La prova comincia con la registrazione del computer, che
+   il Programma fa da solo e che richiede una connessione a internet. Spetta
+   una sola volta per persona e per computer; su alcuni computer, come le
+   macchine virtuali, il Licenziante può chiedere di attivarla a mano.
+   Finita la prova, per continuare a usare il Programma serve un Abbonamento
+   attivo.
+
+4. Abbonamento e rinnovo
+   a) Il Programma funziona finché l'Abbonamento è attivo. Quando
+      l'Abbonamento scade, passati i giorni di tolleranza che il Programma
+      indica, il Programma non avvia più le sue funzioni automatiche; i dati
+      e le impostazioni salvati sul computer dell'Utente restano suoi e
+      consultabili.
+   b) L'Abbonamento non si rinnova da solo: ogni rinnovo è chiesto e pagato
+      dall'Utente, e senza rinnovo non c'è niente da disdire. Prezzo, durata
+      e modalità di pagamento sono quelli indicati al momento dell'acquisto.
+      Il rinnovo è attivo quando il Licenziante conferma il pagamento.
+   c) Per verificare la licenza il Programma si collega di tanto in tanto ai
+      server del Licenziante; può funzionare senza connessione solo per un
+      periodo limitato.
+   d) Restano fermi i diritti che la legge riconosce ai consumatori, incluso
+      il diritto di recesso nei casi e nei modi previsti dal Codice del
+      Consumo (D.Lgs. 206/2005).
+
+5. Cosa non è consentito
+   Salvo quanto consentito dalla legge in modo inderogabile (in particolare
+   dall'art. 64-quater della Legge 633/1941), l'Utente non può:
+   a) copiare, distribuire, vendere, noleggiare, prestare o cedere il
+      Programma o la licenza, né metterli a disposizione di terzi;
+   b) decompilare, disassemblare o fare reverse engineering del Programma,
+      né tentare di ricavarne il codice sorgente;
+   c) modificare il Programma o crearne opere derivate;
+   d) aggirare, disattivare o manomettere la verifica della licenza, il
+      periodo di prova o i limiti dell'Abbonamento;
+   e) usare un Abbonamento su più di un computer o condividere con altri i
+      propri codici.
+
+6. Componenti di terze parti
+   Il Programma include Componenti di terze parti, elencati con le relative
+   licenze nel file THIRD_PARTY_NOTICES.txt distribuito insieme al
+   Programma. Ogni Componente di terze parti è regolato dalla propria
+   licenza, che per quel componente prevale su questo contratto; nulla in
+   questo contratto limita i diritti che quelle licenze riconoscono.
+
+7. Servizi di terzi e responsabilità dell'Utente
+   PowerGram non è affiliato, approvato o sponsorizzato da Instagram, Meta o
+   da altri servizi con cui interagisce. L'Utente usa il Programma sotto la
+   propria responsabilità ed è il solo responsabile del rispetto dei termini
+   d'uso di quei servizi e delle leggi applicabili. L'automazione di un
+   account può portare a limitazioni, sospensioni o alla chiusura
+   dell'account da parte del servizio: il Licenziante non risponde di queste
+   conseguenze.
+
+8. Dati personali
+   Per la registrazione e la verifica della licenza il Programma invia ai
+   server del Licenziante: un codice del computer e le impronte (hash) degli
+   identificativi di Windows, della scheda madre e del disco, mai gli
+   identificativi stessi; se il computer è una macchina virtuale; il nome
+   del computer; la versione del Programma. Il Licenziante conserva anche le
+   date dei controlli e l'indirizzo IP in forma non leggibile (hash con
+   chiave), per riconoscere le prove ripetute. Chi paga comunica inoltre al
+   Licenziante i dati del pagamento (come nome e indirizzo email) attraverso
+   il servizio di pagamento. Questi dati sono trattati secondo l'informativa
+   privacy disponibile al momento della registrazione e il Regolamento (UE)
+   2016/679.
+
+9. Aggiornamenti
+   Il Licenziante può rilasciare aggiornamenti, che fanno parte del
+   Programma e sono regolati da questo contratto. Il Licenziante può
+   modificare, aggiungere o togliere funzioni, anche per adeguarsi ai
+   cambiamenti dei servizi di terzi.
+
+10. Garanzia
+   Il Programma è fornito «così com'è». Nei limiti consentiti dalla legge,
+   il Licenziante non garantisce che il Programma sia privo di errori, che
+   funzioni senza interruzioni o che continui a funzionare con versioni
+   future dei servizi di terzi. Restano salve le garanzie che la legge
+   riconosce ai consumatori e che non possono essere escluse.
+
+11. Limitazione di responsabilità
+   Nei limiti consentiti dalla legge, il Licenziante non risponde di danni
+   indiretti, perdita di dati, di account, di profitti o di opportunità, e
+   la sua responsabilità complessiva non supera quanto pagato dall'Utente
+   per l'Abbonamento nei 12 mesi precedenti il fatto. Questi limiti non si
+   applicano in caso di dolo o colpa grave (art. 1229 c.c.) né ai diritti
+   inderogabili dei consumatori.
+
+12. Risoluzione
+   La licenza cessa alla fine dell'Abbonamento o del periodo di prova, e
+   immediatamente se l'Utente viola l'articolo 5. Alla cessazione l'Utente
+   deve smettere di usare il Programma. Gli articoli 5, 6, 7, 10, 11 e 13
+   restano validi anche dopo.
+
+13. Legge applicabile e foro competente
+   Questo contratto è regolato dalla legge italiana. Per le controversie con
+   un consumatore è competente il foro del luogo in cui il consumatore
+   risiede; negli altri casi è competente in via esclusiva il foro della
+   sede del Licenziante.
+
+14. Contatti
+   Per domande su questo contratto: il recapito del Licenziante indicato
+   al momento della registrazione e dell'acquisto.
+
+
+==============================================================================
+POWERGRAM END USER LICENSE AGREEMENT (English translation)
+==============================================================================
+
+By installing, starting or using PowerGram you accept this agreement. If you
+do not accept it, do not install or use the program.
+
+1. Parties and definitions
+   "Licensor": the holder of the rights in PowerGram, whose details and
+   contacts are stated at registration and purchase.
+   "User": the individual or legal entity that installs or uses PowerGram.
+   "Program": PowerGram, i.e. the software, its updates, the documentation
+   and the files that come with it, excluding Third-party components.
+   "Third-party components": software written by others and included in the
+   Program, listed in the file THIRD_PARTY_NOTICES.txt.
+   "Subscription": the paid period of use bought by the User, with the
+   duration and price stated at purchase. Each Subscription covers one
+   computer only.
+
+2. License grant
+   The Licensor grants the User a non-exclusive, non-transferable,
+   non-sublicensable license to use the Program, for the trial period and
+   then for the duration of the Subscription, on one computer only. The
+   Licensor may, at its discretion, grant licenses with no expiry. The
+   Program is licensed, not sold: ownership of and all rights in the Program
+   remain with the Licensor.
+
+3. Trial period
+   On first start the Program works in full for 10 (ten) days, free of
+   charge. The trial begins when the computer is registered, which the
+   Program does by itself and which needs an internet connection. It is
+   granted once per person and per computer; on some computers, such as
+   virtual machines, the Licensor may require it to be activated by hand.
+   After the trial, an active Subscription is required to keep using the
+   Program.
+
+4. Subscription and renewal
+   a) The Program works as long as the Subscription is active. When the
+      Subscription expires, and after the days of grace the Program states,
+      the Program no longer starts its automatic functions; the data and settings stored
+      on the User's computer remain the User's and can still be consulted.
+   b) The Subscription does not renew by itself: each renewal is requested
+      and paid by the User, and without one there is nothing to cancel.
+      Price, duration and payment methods are those stated at purchase. A
+      renewal is active once the Licensor confirms the payment.
+   c) To check the license the Program connects from time to time to the
+      Licensor's servers; it can work offline only for a limited period.
+   d) The rights the law grants to consumers are not affected, including the
+      right of withdrawal in the cases and manner provided by the Italian
+      Consumer Code (Legislative Decree 206/2005).
+
+5. What is not allowed
+   Except as mandatorily permitted by law (in particular by article
+   64-quater of Italian Law 633/1941), the User may not:
+   a) copy, distribute, sell, rent, lend or transfer the Program or the
+      license, or make them available to third parties;
+   b) decompile, disassemble or reverse engineer the Program, or attempt to
+      derive its source code;
+   c) modify the Program or create derivative works of it;
+   d) circumvent, disable or tamper with the license check, the trial
+      period or the limits of the Subscription;
+   e) use a Subscription on more than one computer or share the User's codes
+      with others.
+
+6. Third-party components
+   The Program includes Third-party components, listed with their licenses
+   in the file THIRD_PARTY_NOTICES.txt distributed with the Program. Each
+   Third-party component is governed by its own license, which for that
+   component prevails over this agreement; nothing in this agreement limits
+   the rights those licenses grant.
+
+7. Third-party services and User responsibility
+   PowerGram is not affiliated with, endorsed or sponsored by Instagram,
+   Meta or any other service it interacts with. The User uses the Program at
+   the User's own risk and is solely responsible for complying with the
+   terms of use of those services and with applicable law. Automating an
+   account may lead the service to restrict, suspend or close the account:
+   the Licensor is not liable for these consequences.
+
+8. Personal data
+   To register and check the license the Program sends to the Licensor's
+   servers: a code of the computer and the fingerprints (hashes) of the
+   identifiers of Windows, the motherboard and the disk, never the
+   identifiers themselves; whether the computer is a virtual machine; the
+   computer's name; the Program's version. The Licensor also keeps the dates
+   of the checks and the IP address in unreadable form (keyed hash), to
+   recognise repeated trials. Users who pay also give the Licensor their
+   payment details (such as name and email address) through the payment
+   service. These data are processed under the privacy notice available at
+   registration and Regulation (EU) 2016/679.
+
+9. Updates
+   The Licensor may release updates, which are part of the Program and are
+   governed by this agreement. The Licensor may change, add or remove
+   features, including to adapt to changes in third-party services.
+
+10. Warranty
+   The Program is provided "as is". To the extent permitted by law, the
+   Licensor does not warrant that the Program is error-free, that it works
+   without interruption or that it will keep working with future versions
+   of third-party services. Warranties that the law grants to consumers and
+   that cannot be excluded are not affected.
+
+11. Limitation of liability
+   To the extent permitted by law, the Licensor is not liable for indirect
+   damages, loss of data, accounts, profits or opportunities, and its total
+   liability does not exceed what the User paid for the Subscription in the
+   12 months before the event. These limits do not apply in case of wilful
+   misconduct or gross negligence (article 1229 of the Italian Civil Code)
+   nor to consumers' mandatory rights.
+
+12. Termination
+   The license ends at the end of the Subscription or of the trial period,
+   and immediately if the User breaches article 5. On termination the User
+   must stop using the Program. Articles 5, 6, 7, 10, 11 and 13 survive
+   termination.
+
+13. Governing law and jurisdiction
+   This agreement is governed by Italian law. For disputes with a consumer
+   the courts of the place where the consumer resides have jurisdiction; in
+   all other cases the courts of the Licensor's registered office have
+   exclusive jurisdiction.
+
+14. Contact
+   For questions about this agreement: the Licensor's contact stated at
+   registration and purchase.

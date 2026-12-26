@@ -1,0 +1,3 @@
+# The setup goes in the release, never in the repository
+*.exe
+*.zip
